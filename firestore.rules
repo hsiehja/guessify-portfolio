@@ -1,0 +1,37 @@
+// DRAFT: not deployed and not tested against the live project. Compare it with
+// the rules in the Firebase console before using it.
+//
+// Guessify signs in with Spotify, not Firebase Auth, so `request.auth` is always
+// null and these rules cannot tell players apart. They limit the damage by
+// blocking sensitive fields, deletes and edits to finished games, but a player
+// could still forge a profile or score. Fixing that needs Firebase Auth.
+//
+// Run server/scripts/removeSensitiveUserFields.js first. Otherwise, players
+// whose documents still contain tokens will not be able to log in.
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId} {
+      allow get: if true;
+      allow create, update: if request.resource.data.spotifyId == userId
+        && !request.resource.data.keys().hasAny(
+          ['accessToken', 'refreshToken', 'expiresAt', 'email']);
+    }
+
+    match /games/{gameId} {
+      allow read: if true;
+      allow create: if request.resource.data.userId is string
+        && request.resource.data.genre is string
+        && request.resource.data.score is int
+        && request.resource.data.score >= 0;
+    }
+
+    match /rooms/{roomCode} {
+      allow get, create: if true;
+    }
+
+    match /gamesMulti/{roomCode} {
+      allow get, create, update: if true;
+    }
+  }
+}

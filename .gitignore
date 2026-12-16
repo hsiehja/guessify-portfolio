@@ -1,0 +1,25 @@
+# Firebase service account
+server/serviceAccountKey.json
+
+# Dependencies
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Other credentials
+*serviceAccount*.json
+*.pem
+*.key
+
+# Generated files
+build/
+coverage/
+npm-debug.log*
+firebase-debug.log*
+.vercel/

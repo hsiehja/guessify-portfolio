@@ -1,0 +1,17 @@
+/* Game over page button */
+  .view-results-button {
+    background-color: var(--color-error-secondary);
+    border: 2px solid var(--color-error-primary);
+    border-radius: 60px;
+    padding: 10px 20px;
+    color: var(--color-error-primary);
+    font-size: 16px;
+    cursor: pointer;
+    font-family: inherit;
+    margin: 20px 0;
+  }
+
+  /* On hover */
+  .view-results-button:hover {
+    filter: brightness(90%);
+  }
