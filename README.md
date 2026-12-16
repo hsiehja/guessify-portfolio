@@ -34,13 +34,23 @@ Automated tests do not contact Spotify, Firestore or OpenAI, so check those conn
 
 ## Screenshots
 
+The in-game and leaderboard screenshots show the app running with sample players, songs and scores.
+
+**Choosing a genre**
+
 ![Genre selection](docs/screenshots/genres.png)
 
-> **Screenshots to add:**
->
-> - Placeholder: a single-player round (`docs/screenshots/game.png`)
-> - Placeholder: a multiplayer round (`docs/screenshots/multiplayer.png`)
-> - Placeholder: the leaderboard or profile page (`docs/screenshots/leaderboard.png`)
+**Single-player round**
+
+![A single-player round with a blurred album cover, a countdown and the score](docs/screenshots/game.png)
+
+**Multiplayer round, as seen by the host**
+
+![A multiplayer round showing the other players' guesses](docs/screenshots/multiplayer.png)
+
+**Leaderboard**
+
+![The top five players and the logged-in player's distance from the next rank](docs/screenshots/leaderboard.png)
 
 ## Technology stack
 
