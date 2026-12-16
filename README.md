@@ -1,6 +1,6 @@
 # Guessify
 
-Guessify is a browser game about recognizing songs. It plays a song from Spotify, hides the album cover, and gives you 15 seconds to type the title. You can play alone for a high score, or with friends in a live room where everyone hears the same song.
+Guessify is a music guessing game where players listen to songs from Spotify playlists and try to identify them. Players can choose music categories, test their music knowledge, and compete for points based on how quickly they recognize each song.
 
 ![Guessify home page](docs/screenshots/home.png)
 
