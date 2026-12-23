@@ -2,9 +2,9 @@
 
 Guessify is a multiplayer music guessing game: hear a Spotify track, name it before your friends do, and score more for speed.
 
-My role: I was the sole web developer on a team of four, and built the React frontend, Spotify integration, and real-time game server. Haley Park did graphic design, Winnie Teng did UI/UX design, and Jocelyn Ni managed the project.
+**My role:** I was the sole web developer on a team of four, and built the React frontend, Spotify integration, and real-time game server. Haley Park did graphic design, Winnie Teng did UI/UX design, and Jocelyn Ni managed the project.
 
-About this repo: This is my portfolio version of our Spring 2025 group project. Since then, I've switched Spotify login to PKCE so the app no longer needs a client secret, rebuilt single-player rounds as a state machine, moved the multiplayer room logic into its own server module, and added automated tests, CI, draft Firestore security rules and this documentation.
+**About this repo:** This is my portfolio version of our Spring 2025 group project. Since then, I've switched Spotify login to PKCE so the app no longer needs a client secret, rebuilt single-player rounds as a state machine, moved the multiplayer room logic into its own server module, and added automated tests, CI, draft Firestore security rules and this documentation.
 
 ![Guessify home page](docs/screenshots/home.png)
 
